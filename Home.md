@@ -52,6 +52,15 @@ This part depends on the size of your CNC.
 - [Angle Corner](https://github.com/rbirri/CNC-Machine/blob/master/parts/Angle-Corner.png)
 - [Universal Bracket Triple](https://github.com/rbirri/CNC-Machine/blob/master/parts/Universal-Bracket-Triple.png)
 - [Spacer Blocks](https://github.com/rbirri/CNC-Machine/blob/master/parts/Spacer-Blocks.png)
-- [Eccentric Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Eccentric-Spacerspng)
+- [Eccentric Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Eccentric-Spacers.png)
 - [Aluminium Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Aluminium-Spacers.png)
 - [Precision Shims](https://github.com/rbirri/CNC-Machine/blob/master/parts/Precision-Shims.png)
+
+### Hardware
+
+- [Lock-Collars](https://github.com/rbirri/CNC-Machine/blob/master/parts/Lock-Collarsæ.png)
+- [Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/Tee-Nuts.png)
+- [M5 Nyloc Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Nyloc-Nuts.png)
+- [M5 Low Profile](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Low-Profile.png)
+- [NEMA23](https://github.com/rbirri/CNC-Machine/blob/master/parts/NEMA23.png)
+- [M5 Drop In Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Drop-In-Tee-Nuts)
