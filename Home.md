@@ -58,7 +58,7 @@ This part depends on the size of your CNC.
 
 ### Hardware
 
-- [Lock-Collars](https://github.com/rbirri/CNC-Machine/blob/master/parts/Lock-Collarsæ.png)
+- [Lock Collars](https://github.com/rbirri/CNC-Machine/blob/master/parts/Lock-Collarsæ.png)
 - [Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/Tee-Nuts.png)
 - [M5 Nyloc Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Nyloc-Nuts.png)
 - [M5 Low Profile](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Low-Profile.png)
