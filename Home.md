@@ -11,4 +11,5 @@ Sourcing the parts from the OX Assembly Manual
 
 ### Plates
 
-- Y Plates [Y Plates](https://github.com/rbirri/parts.png).
+- Y Plates [Y Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Plate.png)
+- Y Braces [Y braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Braces.png)
