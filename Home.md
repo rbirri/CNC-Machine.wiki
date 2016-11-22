@@ -63,6 +63,7 @@ Both comes from the same package from [AliExpress](https://fr.aliexpress.com/ite
 ### Hardware
 
 - [Lock Collars](https://github.com/rbirri/CNC-Machine/blob/master/parts/Lock-Collarsæ.png)  
+
 Got them from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-machine-parts-Shaft-Lock-Collar-5mm-8mm-V-Slot-Linear-Extrusion-3D-Printer-RepRap/32369449561.html).  
 
 - [Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/Tee-Nuts.png), [M5 Nyloc Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Nyloc-Nuts.png) & [M5 Low Profile](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Low-Profile.png)  
