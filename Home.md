@@ -38,13 +38,11 @@ This part depends on the size of your CNC.
 
 ### Motion Components
 
-- [Solid V Wheels](https://github.com/rbirri/CNC-Machine/blob/master/parts/Solid-V-Wheels.png)
-- [625-2RS Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/625-2RS-Bearing.png)
+- [Solid V Wheels](https://github.com/rbirri/CNC-Machine/blob/master/parts/Solid-V-Wheels.png), [625-2RS Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/625-2RS-Bearing.png)
 
 Both comes from the same package from [AliExpress](https://fr.aliexpress.com/item/Solid-V-wheel-Kit-for-V-Slot/32315153844.html). Very handy kit.  
 
-- [ACME Lead Screw](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Lead-screw.png)
-- [ACME Nut Block](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Nut-Block.png)  
+- [ACME Lead Screw](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Lead-screw.png), [ACME Nut Block](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Nut-Block.png)  
 
 Both comes from the same package from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-miller-Z-axis-parts-ACME-threaded-rod-anti-backlash-8mm-nut-block-215-mm/32596474041.html)  
 
@@ -67,9 +65,7 @@ Both comes from the same package from [AliExpress](https://fr.aliexpress.com/ite
 - [Lock Collars](https://github.com/rbirri/CNC-Machine/blob/master/parts/Lock-Collarsæ.png)  
 Got them from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-machine-parts-Shaft-Lock-Collar-5mm-8mm-V-Slot-Linear-Extrusion-3D-Printer-RepRap/32369449561.html).  
 
-- [Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/Tee-Nuts.png)
-- [M5 Nyloc Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Nyloc-Nuts.png)
-- [M5 Low Profile](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Low-Profile.png)  
+- [Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/Tee-Nuts.png), [M5 Nyloc Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Nyloc-Nuts.png) & [M5 Low Profile](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Low-Profile.png)  
 
 Those 3 come from the same package from [AliExpress](https://fr.aliexpress.com/item/Hardware-for-v-slot-openbuilds-shapeoko-OX-cnc-Low-profile-screws-M5-black/32658498375.html). Perfect kit.  
 
