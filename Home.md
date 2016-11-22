@@ -30,4 +30,19 @@ I printed this [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/STL/
 - [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-End.png)  
 Fits my printer bed. A printed version of it should fit, I don't think this part would suffer from too much stress.  
 I couldn't find any STL file for it, so I used Fusion 360 to create a STL file from the STP.  
-I printed this [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/STL/y-end-plate.stl).  
+I printed this [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/STL/y-end-plate.stl).   
+
+### V-Slots
+
+This part depends on the size of your CNC.
+
+### Motion Components
+
+- [Solid V Wheels](https://github.com/rbirri/CNC-Machine/blob/master/parts/Solid-V-Wheels.png)
+- [625-2RS Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/625-2RS-Bearing.png)
+- [ACME Lead Screw](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Lead-screw.png)
+- [ACME Nut Block](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Nut-Block.png)
+- [688ZZ Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/688ZZ.png)
+- [Flexible Coupler](https://github.com/rbirri/CNC-Machine/blob/master/parts/Flexible-Coupler.png)
+- [GT3 Pulleys](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Pulley.png)
+- [GT3 Timing belt](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Belt.png)
