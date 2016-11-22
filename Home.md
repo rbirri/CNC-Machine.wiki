@@ -13,3 +13,5 @@ Sourcing the parts from the OX Assembly Manual
 
 - Y Plates [Y Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Plate.png)
 - Y Braces [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Brace.png)
+- X Plates [X Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/X-Plate.png)
+- Threaded Rod mounts Plates [X Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/Threaded-Rod.png)
