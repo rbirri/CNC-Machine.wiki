@@ -40,6 +40,9 @@ This part depends on the size of your CNC.
 
 - [Solid V Wheels](https://github.com/rbirri/CNC-Machine/blob/master/parts/Solid-V-Wheels.png)
 - [625-2RS Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/625-2RS-Bearing.png)
+
+Both comes the same package from [AliExpress](https://fr.aliexpress.com/item/Solid-V-wheel-Kit-for-V-Slot/32315153844.html)  
+
 - [ACME Lead Screw](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Lead-screw.png)
 - [ACME Nut Block](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Nut-Block.png)
 - [688ZZ Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/688ZZ.png)
