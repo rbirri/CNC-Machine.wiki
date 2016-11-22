@@ -41,12 +41,12 @@ This part depends on the size of your CNC.
 - [Solid V Wheels](https://github.com/rbirri/CNC-Machine/blob/master/parts/Solid-V-Wheels.png)
 - [625-2RS Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/625-2RS-Bearing.png)
 
-Both comes the same package from [AliExpress](https://fr.aliexpress.com/item/Solid-V-wheel-Kit-for-V-Slot/32315153844.html)  
+Both comes from the same package from [AliExpress](https://fr.aliexpress.com/item/Solid-V-wheel-Kit-for-V-Slot/32315153844.html). Very handy kit.  
 
 - [ACME Lead Screw](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Lead-screw.png)
 - [ACME Nut Block](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Nut-Block.png)  
 
-Both comes the same package from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-miller-Z-axis-parts-ACME-threaded-rod-anti-backlash-8mm-nut-block-215-mm/32596474041.html)  
+Both comes from the same package from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-miller-Z-axis-parts-ACME-threaded-rod-anti-backlash-8mm-nut-block-215-mm/32596474041.html)  
 
 - [688ZZ Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/688ZZ.png)
 - [Flexible Coupler](https://github.com/rbirri/CNC-Machine/blob/master/parts/Flexible-Coupler.png)
@@ -65,9 +65,13 @@ Both comes the same package from [AliExpress](https://fr.aliexpress.com/item/OX-
 ### Hardware
 
 - [Lock Collars](https://github.com/rbirri/CNC-Machine/blob/master/parts/Lock-Collarsæ.png)
+
 - [Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/Tee-Nuts.png)
 - [M5 Nyloc Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Nyloc-Nuts.png)
-- [M5 Low Profile](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Low-Profile.png)
+- [M5 Low Profile](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Low-Profile.png)  
+
+Those 3 come from the same package from [AliExpress](https://fr.aliexpress.com/item/Hardware-for-v-slot-openbuilds-shapeoko-OX-cnc-Low-profile-screws-M5-black/32658498375.html). Perfect kit.  
+
 - [NEMA23](https://github.com/rbirri/CNC-Machine/blob/master/parts/NEMA23.png)
 - [M5 Drop In Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Drop-In-Tee-Nuts)  
 Impossible to find them cheap, you won't need them.
