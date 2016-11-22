@@ -7,3 +7,8 @@ Sourcing the parts from the OX Assembly Manual
 - Motion Components
 - Brackets & Spacers
 - Hardware
+
+
+### Plates
+
+- Y Plates [Y Plates](https://github.com/rbirri/parts.png).
