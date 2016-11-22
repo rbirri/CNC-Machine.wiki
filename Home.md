@@ -15,3 +15,4 @@ Welcome to the CNC-Machine wiki!
 - [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Brace.png)
 - [X Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/X-Plate.png)
 - [Threaded Rod Mount Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Threaded-Rod.png)
+- [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-End.png)
