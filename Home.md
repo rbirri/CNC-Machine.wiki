@@ -12,7 +12,7 @@ Welcome to the CNC-Machine wiki!
 ### Plates
 
 - [Y Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Plate.png)  
-Too big for my 3D printer bed. Got to order them from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-machine-parts-OX-X-Axis-Front-Plate-OX-Y-Gantry-Plate6mm-OX-Back-X/32474229104.html)  
+Too big for my 3D printer bed. Got to order them from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-machine-parts-OX-X-Axis-Front-Plate-OX-Y-Gantry-Plate6mm-OX-Back-X/32474229104.html).  
 
 - [X Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/X-Plates.png)  
 Does fit the printer bed but may introduce too much flex if printed. Got to order them from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-machine-parts-OX-X-Axis-Front-Plate-OX-Y-Gantry-Plate6mm-OX-Back-X/32474229104.html). Same kit than the Y Plates.
