@@ -17,7 +17,7 @@ Too big for my 3D printer bed. Got to order them from [AliExpress](https://fr.al
 - [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Brace.png)  
 Fits my printer bed, a printed version of it should fit. I don't think this part would suffer from too much stress.  
 I couldn't find any STL file for it, so I used Fusion 360 to create a STL file from the STP.  
-I printed this [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Brace.png)  
+I printed this [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/STL/y-end-plate.stl)  
 - [X Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/X-Plate.png)
 - [Threaded Rod Mount Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Threaded-Rod.png)
 - [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/STL/y-end-plate.stl)
