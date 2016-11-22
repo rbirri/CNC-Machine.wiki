@@ -20,4 +20,4 @@ I couldn't find any STL file for it, so I used Fusion 360 to create a STL file f
 I printed this [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Brace.png)  
 - [X Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/X-Plate.png)
 - [Threaded Rod Mount Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Threaded-Rod.png)
-- [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-End.png)
+- [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/STL/y-end-plate.stl)
