@@ -46,3 +46,12 @@ This part depends on the size of your CNC.
 - [Flexible Coupler](https://github.com/rbirri/CNC-Machine/blob/master/parts/Flexible-Coupler.png)
 - [GT3 Pulleys](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Pulley.png)
 - [GT3 Timing belt](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Belt.png)
+
+### Brackets & Spacers
+
+- [Angle Corner](https://github.com/rbirri/CNC-Machine/blob/master/parts/Angle-Corner.png)
+- [Universal Bracket Triple](https://github.com/rbirri/CNC-Machine/blob/master/parts/Universal-Bracket-Triple.png)
+- [Spacer Blocks](https://github.com/rbirri/CNC-Machine/blob/master/parts/Spacer-Blocks.png)
+- [Eccentric Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Eccentric-Spacerspng)
+- [Aluminium Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Aluminium-Spacers.png)
+- [Precision Shims](https://github.com/rbirri/CNC-Machine/blob/master/parts/Precision-Shims.png)
