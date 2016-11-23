@@ -51,7 +51,7 @@ Got them from [AliExpress](https://fr.aliexpress.com/item/Free-Shipping-5M-GT3-t
 ### Brackets & Spacers
 
 - [Angle Corner](https://github.com/rbirri/CNC-Machine/blob/master/parts/Angle-Corner.png) (14)  
-
+I printed this [Angle Corner](https://github.com/rbirri/CNC-Machine/blob/master/STL/Angle-corner.stl).  
 - [Universal Bracket Triple](https://github.com/rbirri/CNC-Machine/blob/master/parts/Universal-Bracket-Triple.png) (4)  
 
 - [Spacer Blocks](https://github.com/rbirri/CNC-Machine/blob/master/parts/Spacer-Blocks.png) (2)  
