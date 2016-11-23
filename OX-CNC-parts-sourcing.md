@@ -36,16 +36,16 @@ Both comes from the same package from [AliExpress](https://fr.aliexpress.com/ite
 - [ACME Lead Screw](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Lead-screw.png) (1), [ACME Nut Block](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Nut-Block.png) (1)  
 Both comes from the same package from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-miller-Z-axis-parts-ACME-threaded-rod-anti-backlash-8mm-nut-block-215-mm/32596474041.html)  
 
-- [688ZZ Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/688ZZ.png)  
+- [688ZZ Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/688ZZ.png) (2)  
 Got them from [AliExpress](https://fr.aliexpress.com/item/10-pcs-16mm-x-8mm-x-5mm-Metal-Shielded-Deep-Groove-Ball-Bearing-688ZZ-free-shipping/32353747748.html). 
 
-- [Flexible Coupler](https://github.com/rbirri/CNC-Machine/blob/master/parts/Flexible-Coupler.png)  
+- [Flexible Coupler](https://github.com/rbirri/CNC-Machine/blob/master/parts/Flexible-Coupler.png) (1)  
 Got them from [AliExpress](https://fr.aliexpress.com/item/2pcs-lot-3D-printer-Stepper-Motor-Flexible-Coupling-Coupler-Shaft-Couplings-5-mm-8mm-25-mm/1883993524.html).
 
-- [GT3 Pulleys](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Pulley.png)  
+- [GT3 Pulleys](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Pulley.png) (3)  
 Got them from [AliExpress](https://fr.aliexpress.com/item/2pcs-lot-3GT-Timing-pulley-20-Teeth-Bore-6-35mm-fit-2GT-Timing-Belt-Width-6mm/32538966088.html).
 
-- [GT3 Timing belt](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Belt.png)  
+- [GT3 Timing belt](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Belt.png) (3)  
 Got them from [AliExpress](https://fr.aliexpress.com/item/Free-Shipping-5M-GT3-timing-belt-3GT-6-width-6mm-for-3D-printer-3GT-6-Open/32373462411.html).
 
 ### Brackets & Spacers
