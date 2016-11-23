@@ -55,6 +55,7 @@ I printed this [Angle Corner](https://github.com/rbirri/CNC-Machine/blob/master/
 - [Universal Bracket Triple](https://github.com/rbirri/CNC-Machine/blob/master/parts/Universal-Bracket-Triple.png) (4)  
 
 - [Spacer Blocks](https://github.com/rbirri/CNC-Machine/blob/master/parts/Spacer-Blocks.png) (2)  
+I printed this [Spacer Block](https://github.com/rbirri/CNC-Machine/blob/master/STL/Spacer-Block.stl).  
 
 - [Eccentric Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Eccentric-Spacers.png) (20)  
 Got them from [AliExpress](https://fr.aliexpress.com/item/10pcs-Eccentric-Spacers-Openbuilds-5mm-bore-10mm-Wrench-V-Slot-Linear-Aluminium-Extrusion-3D-Printer-RepRap/32632205064.html).  
