@@ -30,38 +30,47 @@ This part depends on the size of your CNC.
 
 ### Motion Components
 
-- [Solid V Wheels](https://github.com/rbirri/CNC-Machine/blob/master/parts/Solid-V-Wheels.png) (30), [625-2RS Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/625-2RS-Bearing.png) (60)
-
+- [Solid V Wheels](https://github.com/rbirri/CNC-Machine/blob/master/parts/Solid-V-Wheels.png) (30), [625-2RS Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/625-2RS-Bearing.png) (60)  
 Both comes from the same package from [AliExpress](https://fr.aliexpress.com/item/Solid-V-wheel-Kit-for-V-Slot/32315153844.html). Very handy kit.  
 
 - [ACME Lead Screw](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Lead-screw.png) (1), [ACME Nut Block](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Nut-Block.png) (1)  
-
 Both comes from the same package from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-miller-Z-axis-parts-ACME-threaded-rod-anti-backlash-8mm-nut-block-215-mm/32596474041.html)  
 
-- [688ZZ Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/688ZZ.png)
-- [Flexible Coupler](https://github.com/rbirri/CNC-Machine/blob/master/parts/Flexible-Coupler.png)
-- [GT3 Pulleys](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Pulley.png)
-- [GT3 Timing belt](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Belt.png)
+- [688ZZ Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/688ZZ.png)  
+Got them from [AliExpress](https://fr.aliexpress.com/item/10-pcs-16mm-x-8mm-x-5mm-Metal-Shielded-Deep-Groove-Ball-Bearing-688ZZ-free-shipping/32353747748.html). 
+
+- [Flexible Coupler](https://github.com/rbirri/CNC-Machine/blob/master/parts/Flexible-Coupler.png)  
+Got them from [AliExpress](https://fr.aliexpress.com/item/2pcs-lot-3D-printer-Stepper-Motor-Flexible-Coupling-Coupler-Shaft-Couplings-5-mm-8mm-25-mm/1883993524.html).
+
+- [GT3 Pulleys](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Pulley.png)  
+Got them from [AliExpress](https://fr.aliexpress.com/item/2pcs-lot-3GT-Timing-pulley-20-Teeth-Bore-6-35mm-fit-2GT-Timing-Belt-Width-6mm/32538966088.html).
+
+- [GT3 Timing belt](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Belt.png)  
+Got them from [AliExpress](https://fr.aliexpress.com/item/Free-Shipping-5M-GT3-timing-belt-3GT-6-width-6mm-for-3D-printer-3GT-6-Open/32373462411.html).
 
 ### Brackets & Spacers
 
-- [Angle Corner](https://github.com/rbirri/CNC-Machine/blob/master/parts/Angle-Corner.png) (14)
-- [Universal Bracket Triple](https://github.com/rbirri/CNC-Machine/blob/master/parts/Universal-Bracket-Triple.png) (4)
-- [Spacer Blocks](https://github.com/rbirri/CNC-Machine/blob/master/parts/Spacer-Blocks.png) (2)
-- [Eccentric Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Eccentric-Spacers.png) (20)
+- [Angle Corner](https://github.com/rbirri/CNC-Machine/blob/master/parts/Angle-Corner.png) (14)  
+
+- [Universal Bracket Triple](https://github.com/rbirri/CNC-Machine/blob/master/parts/Universal-Bracket-Triple.png) (4)  
+
+- [Spacer Blocks](https://github.com/rbirri/CNC-Machine/blob/master/parts/Spacer-Blocks.png) (2)  
+
+- [Eccentric Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Eccentric-Spacers.png) (20)  
 Got them from [AliExpress](https://fr.aliexpress.com/item/10pcs-Eccentric-Spacers-Openbuilds-5mm-bore-10mm-Wrench-V-Slot-Linear-Aluminium-Extrusion-3D-Printer-RepRap/32632205064.html).  
-- [Aluminium Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Aluminium-Spacers.png)
-Got them from [AliExpress](https://fr.aliexpress.com/item/OX-X-carve-shapeoko-CNC-DIY-aluminum-spacers-kit-set-ID-5-mm-1-1-2/32596721295.html). 
-- [Precision Shims](https://github.com/rbirri/CNC-Machine/blob/master/parts/Precision-Shims.png) (86)
-Got them from [AliExpress](https://fr.aliexpress.com/item/711-v-slot-Precision-shim-stainless-steel-100pcs-per-bag-size-8-5-1-openbuild/32492339146.html).
+
+- [Aluminium Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Aluminium-Spacers.png)  
+Got them from [AliExpress](https://fr.aliexpress.com/item/OX-X-carve-shapeoko-CNC-DIY-aluminum-spacers-kit-set-ID-5-mm-1-1-2/32596721295.html).  
+
+- [Precision Shims](https://github.com/rbirri/CNC-Machine/blob/master/parts/Precision-Shims.png) (86)  
+Got them from [AliExpress](https://fr.aliexpress.com/item/711-v-slot-Precision-shim-stainless-steel-100pcs-per-bag-size-8-5-1-openbuild/32492339146.html).  
+
 ### Hardware
 
 - [Lock Collars](https://github.com/rbirri/CNC-Machine/blob/master/parts/Lock-Collarsæ.png) (2)  
-
 Got them from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-machine-parts-Shaft-Lock-Collar-5mm-8mm-V-Slot-Linear-Extrusion-3D-Printer-RepRap/32369449561.html).  
 
 - [Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/Tee-Nuts.png) (80), [M5 Nyloc Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Nyloc-Nuts.png) (53) & [M5 Low Profile](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Low-Profile.png)  
-
 Those 3 come from the same package from [AliExpress](https://fr.aliexpress.com/item/Hardware-for-v-slot-openbuilds-shapeoko-OX-cnc-Low-profile-screws-M5-black/32658498375.html). Perfect kit.  
 
 - [NEMA23](https://github.com/rbirri/CNC-Machine/blob/master/parts/NEMA23.png) (4)
