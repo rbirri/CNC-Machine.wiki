@@ -30,7 +30,7 @@ I printed this [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/STL/
 - [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-End.png)  
 Fits my printer bed. A printed version of it should fit, I don't think this part would suffer from too much stress.  
 I couldn't find any STL file for it, so I used Fusion 360 to create a STL file from the STP.  
-I printed this [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/STL/y-end-plate.stl).   
+I printed this [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/STL/y-end-plate.stl).   
 
 ### V-Slots
 
