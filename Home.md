@@ -1,4 +1,4 @@
-### This project is about creating the cheapest OX CNC possible.
+### This project is to create a cheap OX CNC.
 
 > I plan to build a OX CNC as a proof of concept, just to play with it.  
 So buying a kit is not an option, I find them being too expensive for me.
