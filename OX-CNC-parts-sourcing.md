@@ -49,9 +49,11 @@ Both comes from the same package from [AliExpress](https://fr.aliexpress.com/ite
 - [Universal Bracket Triple](https://github.com/rbirri/CNC-Machine/blob/master/parts/Universal-Bracket-Triple.png) (4)
 - [Spacer Blocks](https://github.com/rbirri/CNC-Machine/blob/master/parts/Spacer-Blocks.png) (2)
 - [Eccentric Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Eccentric-Spacers.png) (20)
+Got them from [AliExpress](https://fr.aliexpress.com/item/10pcs-Eccentric-Spacers-Openbuilds-5mm-bore-10mm-Wrench-V-Slot-Linear-Aluminium-Extrusion-3D-Printer-RepRap/32632205064.html).  
 - [Aluminium Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Aluminium-Spacers.png)
+Got them from [AliExpress](https://fr.aliexpress.com/item/OX-X-carve-shapeoko-CNC-DIY-aluminum-spacers-kit-set-ID-5-mm-1-1-2/32596721295.html). 
 - [Precision Shims](https://github.com/rbirri/CNC-Machine/blob/master/parts/Precision-Shims.png) (86)
-
+Got them from [AliExpress](https://fr.aliexpress.com/item/711-v-slot-Precision-shim-stainless-steel-100pcs-per-bag-size-8-5-1-openbuild/32492339146.html).
 ### Hardware
 
 - [Lock Collars](https://github.com/rbirri/CNC-Machine/blob/master/parts/Lock-Collarsæ.png) (2)  
