@@ -1,69 +1,8 @@
-Welcome to the CNC-Machine wiki!
+### This project is about creating the cheapest OX CNC possible.
 
-## Sourcing the parts from the OX Assembly Manual
+> I plan to build a OX CNC as a proof of concept, just to play with it.  
+So buying a kit is not an option, I find them being too expensive for me.
 
+> The key point to build cheap is to have time. Delivery for China takes weeks so you'll have to wait. But you'll have to keep the momentum alive.  
 
-### Plates
-
-- [Y Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Plate.png)  
-Too big for my 3D printer bed. Got to order them from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-machine-parts-OX-X-Axis-Front-Plate-OX-Y-Gantry-Plate6mm-OX-Back-X/32474229104.html).  
-
-- [X Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/X-Plates.png)  
-Does fit the printer bed but may introduce too much flex if printed. Got to order them from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-machine-parts-OX-X-Axis-Front-Plate-OX-Y-Gantry-Plate6mm-OX-Back-X/32474229104.html). Same kit than the Y Plates.
-
-- [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-Brace.png) (2)  
-Fits my printer bed. A printed version of it should fit, I don't think this part would suffer from too much stress.  
-I couldn't find any STL file for it, so I used Fusion 360 to create a STL file from the STP.  
-I printed this [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/STL/y-brace.stl).  
-
-
-
-- [Threaded Rod Mount Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Threaded-Rod.png)
-
-
-- [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-End.png) (4)  
-Fits my printer bed. A printed version of it should fit, I don't think this part would suffer from too much stress.  
-I couldn't find any STL file for it, so I used Fusion 360 to create a STL file from the STP.  
-I printed this [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/STL/y-end-plate.stl).   
-
-### V-Slots
-
-This part depends on the size of your CNC.
-
-### Motion Components
-
-- [Solid V Wheels](https://github.com/rbirri/CNC-Machine/blob/master/parts/Solid-V-Wheels.png) (30), [625-2RS Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/625-2RS-Bearing.png) (60)
-
-Both comes from the same package from [AliExpress](https://fr.aliexpress.com/item/Solid-V-wheel-Kit-for-V-Slot/32315153844.html). Very handy kit.  
-
-- [ACME Lead Screw](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Lead-screw.png) (1), [ACME Nut Block](https://github.com/rbirri/CNC-Machine/blob/master/parts/ACME-Nut-Block.png) (1)  
-
-Both comes from the same package from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-miller-Z-axis-parts-ACME-threaded-rod-anti-backlash-8mm-nut-block-215-mm/32596474041.html)  
-
-- [688ZZ Bearings](https://github.com/rbirri/CNC-Machine/blob/master/parts/688ZZ.png)
-- [Flexible Coupler](https://github.com/rbirri/CNC-Machine/blob/master/parts/Flexible-Coupler.png)
-- [GT3 Pulleys](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Pulley.png)
-- [GT3 Timing belt](https://github.com/rbirri/CNC-Machine/blob/master/parts/GT3-Belt.png)
-
-### Brackets & Spacers
-
-- [Angle Corner](https://github.com/rbirri/CNC-Machine/blob/master/parts/Angle-Corner.png) (14)
-- [Universal Bracket Triple](https://github.com/rbirri/CNC-Machine/blob/master/parts/Universal-Bracket-Triple.png) (4)
-- [Spacer Blocks](https://github.com/rbirri/CNC-Machine/blob/master/parts/Spacer-Blocks.png) (2)
-- [Eccentric Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Eccentric-Spacers.png) (20)
-- [Aluminium Spacers](https://github.com/rbirri/CNC-Machine/blob/master/parts/Aluminium-Spacers.png)
-- [Precision Shims](https://github.com/rbirri/CNC-Machine/blob/master/parts/Precision-Shims.png) (86)
-
-### Hardware
-
-- [Lock Collars](https://github.com/rbirri/CNC-Machine/blob/master/parts/Lock-Collarsæ.png) (2)  
-
-Got them from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-machine-parts-Shaft-Lock-Collar-5mm-8mm-V-Slot-Linear-Extrusion-3D-Printer-RepRap/32369449561.html).  
-
-- [Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/Tee-Nuts.png) (80), [M5 Nyloc Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Nyloc-Nuts.png) (53) & [M5 Low Profile](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Low-Profile.png)  
-
-Those 3 come from the same package from [AliExpress](https://fr.aliexpress.com/item/Hardware-for-v-slot-openbuilds-shapeoko-OX-cnc-Low-profile-screws-M5-black/32658498375.html). Perfect kit.  
-
-- [NEMA23](https://github.com/rbirri/CNC-Machine/blob/master/parts/NEMA23.png) (4)
-- [M5 Drop In Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Drop-In-Tee-Nuts)  
-Impossible to find them cheap, you won't need them.
+> As this project requires a lot of steps and most of it is waiting I keep track of everything on this github.
