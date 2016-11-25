@@ -26,7 +26,12 @@ I printed this [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/
 
 ### V-Slots
 
-This part depends on the size of your CNC.
+My CNC is 1500x1500. I bought from vslot-europe.com.
+
+- [vs80x20](http://www.vslot-europe.com/home/11-v-slot-80-x-20mm.html#/length-150_cm) 1500 (2)  
+- [vs40x20](http://www.vslot-europe.com/home/9-v-slot-40-x-20mm.html#/length-150_cm) 1500 (3)  
+- [vs60x20](http://www.vslot-europe.com/home/10-v-slot-60-x-20mm.html#/length-150_cm) 1500 (2)  
+- [vs60x20](http://www.vslot-europe.com/home/10-v-slot-60-x-20mm.html#/length-25_cm) 25 (1)  
 
 ### Motion Components
 
