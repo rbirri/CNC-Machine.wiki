@@ -1,4 +1,4 @@
-## Electronics parts sourcing
+## Sourcing electronics parts
 
 - Arduino Uno  
 - GRBL Shield
