@@ -81,5 +81,6 @@ Those 3 come from the same package from [AliExpress](https://fr.aliexpress.com/i
 - [NEMA23](https://github.com/rbirri/CNC-Machine/blob/master/parts/NEMA23.png) (3)
 - NEMA17 (1)  
 For the Z axis.
+
 - [M5 Drop In Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Drop-In-Tee-Nuts)  
 Impossible to find them cheap, you won't need them.
