@@ -84,4 +84,4 @@ For X and Y.
 For the Z axis.
 
 - [M5 Drop In Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Drop-In-Tee-Nuts)  
-Impossible to find them cheap, you won't need them.
+Impossible to find them cheap, but you can print [them](http://www.thingiverse.com/thing:1031567).
