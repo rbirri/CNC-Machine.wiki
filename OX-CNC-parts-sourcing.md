@@ -78,7 +78,8 @@ Got them from [AliExpress](https://fr.aliexpress.com/item/OX-CNC-machine-parts-S
 - [Tee Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/Tee-Nuts.png) (80), [M5 Nyloc Nuts](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Nyloc-Nuts.png) (53) & [M5 Low Profile](https://github.com/rbirri/CNC-Machine/blob/master/parts/M5-Low-Profile.png)  
 Those 3 come from the same package from [AliExpress](https://fr.aliexpress.com/item/Hardware-for-v-slot-openbuilds-shapeoko-OX-cnc-Low-profile-screws-M5-black/32658498375.html). Perfect kit.  
 
-- [NEMA23](https://github.com/rbirri/CNC-Machine/blob/master/parts/NEMA23.png) (3)
+- [NEMA23](https://github.com/rbirri/CNC-Machine/blob/master/parts/NEMA23.png) (3)  
+For X and Y.  
 - NEMA17 (1)  
 For the Z axis.
 
