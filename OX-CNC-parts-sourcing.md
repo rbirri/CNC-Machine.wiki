@@ -15,9 +15,9 @@ I couldn't find any STL file for it, so I used Fusion 360 to create a STL file f
 I printed this [Y Braces](https://github.com/rbirri/CNC-Machine/blob/master/STL/y-brace.stl).  
 
 
-
 - [Threaded Rod Mount Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Threaded-Rod.png)
 
+I first tried to print them, but I think too much flex will happen, I also bought a pair [here](http://www.vslot-europe.com/home/32-threaded-rod-plate-nema17.html)
 
 - [Y End Plates](https://github.com/rbirri/CNC-Machine/blob/master/parts/Y-End.png) (4)  
 Fits my printer bed. A printed version of it should fit, I don't think this part would suffer from too much stress.  
