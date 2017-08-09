@@ -56,6 +56,7 @@ Got them from [AliExpress](https://fr.aliexpress.com/item/Free-Shipping-5M-GT3-t
 
 - [Angle Corner](https://github.com/rbirri/CNC-Machine/blob/master/parts/Angle-Corner.png) (14)  
 I printed this [Angle Corner](https://github.com/rbirri/CNC-Machine/blob/master/STL/Angle-corner.stl).  
+Then I bought from [AliExpress](https://fr.aliexpress.com/item/100pcs-2020-corner-fitting-angle-aluminum-17mmx20mm-L-type-corner-bracket-fastener-2020-bracket-for-2020/32800200928.html).
 - [Universal Bracket Triple](https://github.com/rbirri/CNC-Machine/blob/master/parts/Universal-Bracket-Triple.png) (4)  
 
 - [Spacer Blocks](https://github.com/rbirri/CNC-Machine/blob/master/parts/Spacer-Blocks.png) (2)  
